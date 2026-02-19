@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+}
+.flex-container {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
+.flex-item_left {
+  background-color: #cff2fc;
+  padding: 20px;
+  flex: 30%;
+}
+.flex-item_right {
+  background-color: #f1f1f1;
+  padding: 20px;
+  flex: 70%;
+}
+.pro_container{
+	display: flex;
+	flex-wrap: wrap;
+	padding: 15px;
+}
+.pro_item{
+	text-align: center;
+	flex: 33%;
+	padding: 10px;
+	
+}
+.pro_header{
+	padding: 0px 15px;
+	margin: 0px;
+	font-weight: bold;
+}
+.pro_image{
+	width: 90%;
+}
+.pro_info{
+	padding: 15px 15px 0px 15px;
+}
+
+/* On screens that are 600px wide or less, make the columns stack on top of each other instead of next to each other */
+@media (max-width: 800px) {
+	.flex-container {
+  flex-wrap: wrap;
+}
+
+  #flex-item {
+    flex: 100%;
+  }
+  .pro_item {
+  	flex: 50%;
+  }
+}
+
+#title{
+	background-color: #66b3b3;
+	color: white;
+	text-align: center;
+	padding: 100px;
+	margin: 0px;
+}
+nav{
+	background-color: #323b52;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+
+nav a{
+	color: #f08484;
+	text-decoration: none;
+	display: block;
+	padding: 14px;
+}
+nav a.left{
+	float: left;
+}
+nav a.right{
+	float: right;
+}
+
+nav a:hover{
+	background-color:#f08484 ;
+	color: #323b52;
+}
+#fb{
+	color: blue;
+}
+#yt{
+	color: red;
+}
+#social_h a:hover{
+	text-emphasis: sesame;
+}
+footer{
+	background-color: black;
+	color: white;
+	text-align: center;
+	padding: 14px;
+}
+footer a{
+	color: #66a5d1;
+}
+footer a:hover{
+	background-color: #66a5d1;
+	color: black;
+}
+div.tablecontainer {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  
+}
+
+table, th, td {
+   border: 3px solid black;
+   padding: 8px;
+   text-align: center;
+#tbc{
+	width: 200px;
+}
